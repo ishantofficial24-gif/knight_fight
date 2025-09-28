@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://bpfgp7cuxxj7u"]
+
+[ext_resource type="Texture2D" uid="uid://cnao1itesxbtk" path="res://WhatsApp_Image_2025-09-27_at_22.00.13_28d32cb8-removebg-preview.png" id="1_3e014"]
+[ext_resource type="Script" uid="uid://df1vy0euxj7t2" path="res://scene/main_char.gd" id="1_vtl2s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vtl2s"]
+size = Vector2(36, 60)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_vtl2s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(262, 749)
+shape = SubResource("RectangleShape2D_vtl2s")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(264, 748.00006)
+scale = Vector2(0.1197709, 0.1466628)
+texture = ExtResource("1_3e014")
